@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Дмитрий Максим — Backend-разработчик на C# и .NET</title>
+  <meta name="description" content="Портфолио Дмитрия Максима, студента УрФУ. Backend на C# и .NET, проекты Code&amp;Brew, личные приложения и хакатоны. Открыт к стажировке.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Дмитрий Максим — Backend-разработчик">
+  <meta property="og:description" content="C# · .NET · PostgreSQL. Мои проекты, вклад в командную разработку и резюме.">
+  <link rel="icon" type="image/svg+xml" href="./assets/cat.svg">
+  <link rel="preload" href="./assets/fonts/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./assets/fonts/Manrope_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('trydov1k-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* The site also works with storage disabled. */ }
+  </script>
+  <script src="./projects.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.55v-2.16c-3.23.7-3.9-1.37-3.9-1.37-.52-1.33-1.29-1.68-1.29-1.68-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.28-5.28-5.73 0-1.26.46-2.29 1.2-3.1-.12-.29-.52-1.46.12-3.06 0 0 .99-.32 3.19 1.18a11.07 11.07 0 0 1 5.8 0c2.21-1.5 3.19-1.18 3.19-1.18.64 1.6.24 2.77.12 3.06a4.49 4.49 0 0 1 1.19 3.1c0 4.46-2.7 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.15c0 .31.21.66.8.55A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21.5 3 2 10.6l6.9 2.7L18 6.8l-7.3 7.8 7.9 5.7L21.5 3Z" stroke-linejoin="round" fill="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7.1 20-4.1-9-8.8-4L22 2ZM10.8 13 22 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 5V4c0-1.1-.9-2-2-2H4a2 2 0 0 0-2 2v9c0 1.1.9 2 2 2h1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3a9 9 0 1 0 9.9 10Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-pr" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M6 7.5v9M18 16V9a4 4 0 0 0-4-4h-1"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.8a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7.1-7.1l-1.8 1.7M14 10.2a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7.1 7.1l1.8-1.7"/></symbol>
+    <symbol id="i-study" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5L1 9ZM5 11v6q7 5 14 0v-6m3-1.5v6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  </svg>
+
+  <a class="skip" href="#projects">К проектам</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#about" aria-label="Дмитрий Максим, в начало"><img src="./assets/cat.svg" width="34" height="34" alt=""><span>trydov1k<span class="accent">_</span></span></a>
+      <nav class="navigation" id="nav" aria-label="Главное меню">
+        <a href="#about" aria-current="location">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+        <a href="#education">Образование</a>
+        <a class="mobile-link" href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle need-js" type="button" aria-label="Тёмная тема" aria-pressed="false">
+          <svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <a class="button compact dark-button" href="#contacts"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>Связаться</a>
+        <button class="icon-button menu-button need-js" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="availability"><i aria-hidden="true"></i>Открыт к стажировке</div>
+          <h1 id="name">Дмитрий Максим</h1>
+          <p class="role">Backend-разработчик<span aria-hidden="true">_</span></p>
+          <p class="intro">Учусь в УрФУ на прикладной информатике. Пишу сервисы на <strong>C# и .NET</strong>, проектирую API и работаю с PostgreSQL.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="./Dmitry-Maksim-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Скачать резюме</a>
+            <a class="button outline" href="https://github.com/trydov1k" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="./assets/workstation.webp" alt="" width="1536" height="1024" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap block projects" aria-labelledby="projects-title">
+      <div class="project-heading">
+        <h2 id="projects-title">Проекты</h2>
+        <label class="filter-mobile">
+          <span class="sr-only">Категория проектов</span>
+          <select id="category"></select>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+        <div class="filters need-js" role="group" aria-label="Показать проекты">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="personal" aria-pressed="false">Личные</button>
+          <button type="button" data-filter="team" aria-pressed="false">Командные</button>
+          <button type="button" data-filter="hack" aria-pressed="false">Хакатоны</button>
+          <button type="button" data-filter="study" aria-pressed="false">Учебные</button>
+        </div>
+      </div>
+      <p class="sr-only" id="count" role="status"></p>
+      <div id="grid" class="project-grid"></div>
+      <button id="show-all" type="button" class="button outline" aria-expanded="false" aria-controls="grid" hidden></button>
+      <noscript>
+        <p><a href="https://github.com/Code-Brew-Git-Hub/K.Alert">K.Alert</a> — тимлид и backend-разработчик. Реализовал планировщик командных напоминаний, повторы доставки и хранение истории.</p>
+        <p><a href="https://github.com/trydov1k/DnsSwitcher">DnsSwitcher</a> — написал утилиту для сравнения и выбора DNS на Windows и Linux.</p>
+        <p>BrsCalculator — разработал калькулятор баллов УрФУ с прогнозом по дисциплинам.</p>
+        <p>В <a href="https://github.com/Code-Brew-Git-Hub/FinTracker">FinTracker</a> работал над API финансового трекера, в <a href="https://github.com/Code-Brew-Git-Hub/Enigma-hack">EnigmaHack</a> — над сервером чат-бота.</p>
+        <p>Ещё больше работ в <a href="https://github.com/trydov1k?tab=repositories">профиле GitHub</a>.</p>
+      </noscript>
+    </section>
+
+    <section class="soft-section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap block paired">
+        <h2 id="skills-title">Навыки</h2>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>Пишу API на C# и ASP.NET Core. Разделяю бизнес-логику, работу с данными и HTTP-запросы. Для прототипов использую Python и FastAPI.</dd></div>
+          <div><dt>Базы данных</dt><dd>Проектирую схемы PostgreSQL, настраиваю миграции EF Core. Проверяю, что происходит при откате транзакции и одновременных запросах.</dd></div>
+          <div><dt>Тестирование</dt><dd>Пишу модульные тесты на NUnit и xUnit, проверяю пользовательские сценарии в Playwright. Измеряю производительность с BenchmarkDotNet.</dd></div>
+          <div><dt>Интерфейсы</dt><dd>Делаю веб-приложения на Blazor и JavaScript, а для настольных утилит использую WinForms и Avalonia.</dd></div>
+          <div><dt>Командная работа</dt><dd>Согласую требования и API с командой, оформляю изменения через pull request. Настраиваю сборки в GitHub Actions и запуск через Docker Compose.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="education" class="wrap block paired" aria-labelledby="education-title">
+      <h2 id="education-title">Образование</h2>
+      <div class="learning">
+        <article>
+          <svg class="icon" aria-hidden="true"><use href="#i-study"/></svg>
+          <div><h3>Уральский федеральный университет</h3>
+            <p class="study-sub">Прикладная информатика · Бакалавриат</p>
+            <p>Учусь в ИРИТ-РТФ. В проектном практикуме работаю с командой Code&amp;Brew над K.Alert. На занятиях по анализу данных использую Python и pandas.</p>
+          </div>
+        </article>
+        <article>
+          <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+          <div><h3>Школа промышленной разработки</h3>
+            <p class="study-sub">Контур · Практика на C#</p>
+            <p>Разбираю чистый код, проектирование API и разработку через тесты. Среди моих работ — Markdown-парсер, библиотека форматирования объектов и тесты для облака тегов.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap block paired">
+        <div>
+          <h2 id="contacts-title">Связаться со мной</h2>
+          <p>Ищу стажировку в backend-разработке на C# и .NET. Буду рад обсудить задачи команды и показать свои проекты.</p>
+        </div>
+        <ul class="contacts">
+          <li><a href="https://t.me/trydov1k" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg><span>Telegram</span><strong>@trydov1k</strong></a></li>
+          <li><a href="mailto:trydov1k.work@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Почта</span><strong>trydov1k.work@mail.ru</strong></a><button type="button" class="icon-button need-js" data-copy="trydov1k.work@mail.ru" title="Скопировать почту" aria-label="Скопировать почту"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button></li>
+          <li><a href="https://github.com/trydov1k" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span><strong>trydov1k</strong></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#about" aria-label="В начало"><img src="./assets/cat.svg" width="26" height="26" alt=""><span>trydov1k<span class="accent">_</span></span></a>
+      <span>© 2026 Дмитрий Максим</span>
+      <a class="resume-link" href="./Dmitry-Maksim-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Резюме PDF</a>
+    </div>
+  </footer>
+
+  <dialog id="case" aria-labelledby="case-name">
+    <div class="case-content">
+      <button class="icon-button close" type="button" aria-label="Закрыть проект" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div id="case-body"></div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+  </dialog>
+  <div class="feedback" role="status"></div>
+</body>
+</html>
