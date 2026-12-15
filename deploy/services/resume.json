@@ -1,0 +1,8 @@
+{
+  "name": "resume",
+  "repository": "trydov1k/Resume",
+  "kind": "static",
+  "asset": "resume.tar.gz",
+  "port": 5002,
+  "health": "/"
+}
