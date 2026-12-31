@@ -14,6 +14,9 @@ let filter = 'all';
 let expanded = false;
 
 function sprite(index) {
+  if (typeof index === 'string') {
+    return '<img class="sprite" src="./assets/' + esc(index) + '.svg" alt="" width="64" height="64">';
+  }
   const extra = index >= 6;
   const n = extra ? index - 6 : index;
   const columns = extra ? 4 : 3;
@@ -88,18 +91,20 @@ function externalLink(href, iconName, label, style) {
 function showCase(item) {
   const repo = 'https://github.com/' + item.repo;
   const target = location.href;
-  let links = item.repo ? externalLink(repo, 'github', 'Код на GitHub', 'dark-button') :
+  let links = item.repo ? externalLink(repo, 'github', item.repoLabel || 'Код на GitHub', 'dark-button') :
     externalLink('https://t.me/trydov1k', 'telegram', 'Обсудить проект', 'dark-button');
   if (item.proof) {
     links += externalLink(repo + '/' + item.proof[0], item.proof[0].startsWith('pull') ? 'pr' : 'github', item.proof[1], 'outline');
   }
+  if (item.demo) links += externalLink(item.demo[0], 'link', item.demo[1], 'outline');
   if (/^https?:/.test(target)) {
     links += '<button type="button" class="icon-button" data-copy="' + esc(target) + '" aria-label="Скопировать ссылку на проект" title="Скопировать ссылку">' + icon('link') + '</button>';
   }
   $('#case-body').innerHTML = '<header class="case-heading">' + cover(item, false) + '<div>' +
     '<p class="case-meta">' + esc(item.context) + '</p><h2 id="case-name">' + esc(item.name) +
     '</h2><p class="byline">' + esc(item.role) + '</p></div></header>' +
-    '<div class="case-main"><p>' + esc(item.problem) + '</p><h3>Что я сделал</h3>' +
+    '<div class="case-main"><p>' + esc(item.problem) + '</p><h3>' +
+    (item.teamWork ? 'Что сделала команда' : 'Что я сделал') + '</h3>' +
     '<ul class="work">' + item.contribution.map(t => '<li>' + esc(t) + '</li>').join('') +
     '</ul><h3>Результат</h3><p>' + esc(item.result) + '</p>' + tags(item.stack) +
     '<div class="case-links">' + links + '</div></div>';

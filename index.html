@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Дмитрий Максим — Backend-разработчик на C# и .NET</title>
-  <meta name="description" content="Портфолио Дмитрия Максима, студента УрФУ. Backend на C# и .NET, проекты Code&amp;Brew, личные приложения и хакатоны. Открыт к стажировке.">
+  <meta name="description" content="Дмитрий Максим, backend-разработчик на C# и .NET. Веду команду Code&amp;Brew в проекте K.Alert, пишу API на ASP.NET Core и инструменты для OpenBSD. Открыт к предложениям.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Дмитрий Максим — Backend-разработчик">
-  <meta property="og:description" content="C# · .NET · PostgreSQL. Мои проекты, вклад в командную разработку и резюме.">
+  <meta property="og:description" content="C# · .NET · PostgreSQL. Проекты для СКБ Контур, инструменты для OpenBSD и резюме в PDF.">
+  <meta property="og:image" content="https://trydov1k.github.io/Resume/assets/preview.png">
+  <meta property="og:image:alt" content="Дмитрий Максим — Backend-разработчик на C# и .NET">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="./assets/cat.svg">
   <link rel="preload" href="./assets/fonts/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="./assets/fonts/Manrope_700Bold.woff" as="font" type="font/woff" crossorigin>
@@ -70,10 +73,10 @@
     <section class="hero" id="about" aria-labelledby="name">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="availability"><i aria-hidden="true"></i>Открыт к стажировке</div>
+          <div class="availability"><i aria-hidden="true"></i>Открыт к предложениям по C# и .NET</div>
           <h1 id="name">Дмитрий Максим</h1>
           <p class="role">Backend-разработчик<span aria-hidden="true">_</span></p>
-          <p class="intro">Учусь в УрФУ на прикладной информатике. Пишу сервисы на <strong>C# и .NET</strong>, проектирую API и работаю с PostgreSQL.</p>
+          <p class="intro">Пишу API на <strong>ASP.NET Core</strong> и работаю с PostgreSQL. Учусь в УрФУ и веду команду <a class="inline-link" href="https://github.com/Code-Brew-Git-Hub">Code&amp;Brew</a> в проекте K.Alert для СКБ Контур.</p>
           <div class="hero-actions">
             <a class="button primary" href="./Dmitry-Maksim-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Скачать резюме</a>
             <a class="button outline" href="https://github.com/trydov1k" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -107,8 +110,9 @@
       <noscript>
         <p><a href="https://github.com/Code-Brew-Git-Hub/K.Alert">K.Alert</a> — тимлид и backend-разработчик. Реализовал планировщик командных напоминаний, повторы доставки и хранение истории.</p>
         <p><a href="https://github.com/trydov1k/DnsSwitcher">DnsSwitcher</a> — написал утилиту для сравнения и выбора DNS на Windows и Linux.</p>
-        <p>BrsCalculator — разработал калькулятор баллов УрФУ с прогнозом по дисциплинам.</p>
-        <p>В <a href="https://github.com/Code-Brew-Git-Hub/FinTracker">FinTracker</a> работал над API финансового трекера, в <a href="https://github.com/Code-Brew-Git-Hub/Enigma-hack">EnigmaHack</a> — над сервером чат-бота.</p>
+        <p><a href="https://github.com/trydov1k/BrsCalculator">BRS Calculator</a> — калькулятор баллов с прогнозом оценки. Сейчас поддерживает УрФУ.</p>
+        <p>В <a href="https://github.com/Code-Brew-Git-Hub/FinTracker">FinTracker</a> реализовал аутентификацию, в <a href="https://github.com/Code-Brew-Git-Hub/enigma-motiv-assistant">EnigmaHack</a> работал над сервером чат-бота.</p>
+        <p><a href="https://github.com/trydov1k/OpenBsdDeploy">OpenBSD Deploy</a> обновляет службы и сайты из GitHub Releases. В <a href="https://github.com/trydov1k/OpenDepler">OpenDepler</a> экспериментирую с запуском процессов на Go.</p>
         <p>Ещё больше работ в <a href="https://github.com/trydov1k?tab=repositories">профиле GitHub</a>.</p>
       </noscript>
     </section>
@@ -121,7 +125,8 @@
           <div><dt>Базы данных</dt><dd>Проектирую схемы PostgreSQL, настраиваю миграции EF Core. Проверяю, что происходит при откате транзакции и одновременных запросах.</dd></div>
           <div><dt>Тестирование</dt><dd>Пишу модульные тесты на NUnit и xUnit, проверяю пользовательские сценарии в Playwright. Измеряю производительность с BenchmarkDotNet.</dd></div>
           <div><dt>Интерфейсы</dt><dd>Делаю веб-приложения на Blazor и JavaScript, а для настольных утилит использую WinForms и Avalonia.</dd></div>
-          <div><dt>Командная работа</dt><dd>Согласую требования и API с командой, оформляю изменения через pull request. Настраиваю сборки в GitHub Actions и запуск через Docker Compose.</dd></div>
+          <div><dt>Инфраструктура</dt><dd>Настраиваю сборки в GitHub Actions и запуск через Docker Compose. Для OpenBSD написал утилиту обновления сервисов и сайтов. Изучаю Go на примере изоляции процессов.</dd></div>
+          <div><dt>Командная работа</dt><dd>В Code&amp;Brew согласую требования и контракты API с командой. Для K.Alert описал правила повторной доставки сообщений и представил проект на предзащите.</dd></div>
         </dl>
       </div>
     </section>
@@ -133,7 +138,7 @@
           <svg class="icon" aria-hidden="true"><use href="#i-study"/></svg>
           <div><h3>Уральский федеральный университет</h3>
             <p class="study-sub">Прикладная информатика · Бакалавриат</p>
-            <p>Учусь в ИРИТ-РТФ. В проектном практикуме работаю с командой Code&amp;Brew над K.Alert. На занятиях по анализу данных использую Python и pandas.</p>
+            <p>Учусь в ИРИТ-РТФ. На проектном практикуме мы разрабатываем приложения для СКБ Контур. Начали с учёта личных финансов в FinTracker, сейчас работаем над командными напоминаниями в K.Alert.</p>
           </div>
         </article>
         <article>
@@ -150,7 +155,7 @@
       <div class="wrap block paired">
         <div>
           <h2 id="contacts-title">Связаться со мной</h2>
-          <p>Ищу стажировку в backend-разработке на C# и .NET. Буду рад обсудить задачи команды и показать свои проекты.</p>
+          <p>В первую очередь меня интересует бэкенд на C# и .NET. Готов изучать Go и развиваться в DevOps или системном администрировании.</p>
         </div>
         <ul class="contacts">
           <li><a href="https://t.me/trydov1k" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg><span>Telegram</span><strong>@trydov1k</strong></a></li>

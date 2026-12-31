@@ -88,6 +88,8 @@ button { cursor:pointer; padding:0; border:0; background:transparent; font:inher
 @keyframes cursor { 0%,60%,100% {opacity:1} 61%,99% {opacity:0} }
 .intro { max-width:30.6rem; margin-top:1.4rem; color:var(--muted); font-size:clamp(1.05rem,1.35vw,1.175rem); line-height:1.58; letter-spacing:-.022em; text-wrap:balance }
 .intro strong { font-weight:700; color:var(--ink) }
+.inline-link { color:var(--green-ink); font-weight:700; text-decoration:underline; text-underline-offset:.18em }
+.inline-link:hover { color:var(--green-hover) }
 .hero-actions { gap:.87rem; margin-top:1.95rem; flex-wrap:wrap }
 .hero-visual { position:relative; width:104%; margin-left:-1%; pointer-events:none }
 .hero-visual img { width:100%; height:auto; object-fit:contain; user-select:none }
@@ -120,6 +122,7 @@ button { cursor:pointer; padding:0; border:0; background:transparent; font:inher
 .gold { --tile:#fff1c5; --spark:#dda647 }
 .sprite { display:block; width:var(--sprite-size,38%); aspect-ratio:1; position:relative; background-image:url(./assets/projects.webp); background-size:300% 200%; background-repeat:no-repeat; background-position:var(--x) var(--y); transform:translate(var(--dx,0),var(--dy,0)) }
 .sprite.atlas { background-image:url(./assets/more.webp); background-size:400% 300% }
+img.sprite { background:none; height:auto }
 .sparks { position:absolute; inset:0; pointer-events:none }
 .sparks i { position:absolute; width:1rem; height:1rem; background:currentColor; clip-path:polygon(40% 0,60% 0,60% 25%,75% 25%,75% 40%,100% 40%,100% 60%,75% 60%,75% 75%,60% 75%,60% 100%,40% 100%,40% 75%,25% 75%,25% 60%,0 60%,0 40%,25% 40%,25% 25%,40% 25%) }
 .sparks i:nth-child(1){top:24%;left:21%}

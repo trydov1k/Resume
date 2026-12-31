@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <path fill="#372b66" opacity=".2" d="M8 50h48v4h-8v2H18v-2H8z"/>
+  <!-- Isometric shipping crate -->
+  <path fill="#27243c" d="M30 7h6v2h5v2h5v2h5v2h5v2h3v29h-4v2h-5v2h-5v2h-5v2h-5v2h-6v-2h-5v-2h-5v-2h-5v-2H9v-2H5V17h4v-2h5v-2h5v-2h5V9h6z"/>
+  <path fill="#ffda8b" d="M31 9h4v2h5v2h5v2h5v2h5v2h-5v2h-5v2h-5v2h-5v2h-6v-2h-5v-2h-5v-2h-5v-2H9v-1h2v-1h5v-2h5v-2h5v-2h5z"/>
+  <path fill="#df853b" d="M7 20h3v2h5v2h5v2h5v2h5v25h-4v-2h-5v-2h-5v-2h-5v-2H7z"/>
+  <path fill="#ffb955" d="M7 20h3v2h5v2h5v2h5v2h5v22h-4v-2h-5v-2h-5v-2h-5v-2H7z"/>
+  <path fill="#a45339" d="M33 29h3v-2h5v-2h5v-2h5v-2h5v-1h1v24h-3v2h-5v2h-5v2h-5v2h-5v1h-1z"/>
+  <path fill="#d57637" d="M34 30h3v-2h5v-2h5v-2h5v-2h3v20h-3v2h-5v2h-5v2h-5v2h-3z"/>
+  <path fill="#fff5c3" d="M8 21h2v19H8zm18-10h5v2h-5zm-5 2h5v2h-5zm-5 2h5v2h-5zm-5 2h5v2h-5zm17 12h2v20h-2z"/>
+  <path fill="#342842" d="M20 13h7v2h5v2h5v2h5v2h5v2h2v12h-3v2h-4v2h-3V26h-4v-2h-5v-2h-5v-2h-5v-2h-5v-3h5z"/>
+  <path fill="#62dafa" d="M21 14h4v2h5v2h5v2h5v2h5v2h-4v1h-1v-1h-4v-2h-5v-2h-5v-2h-5v-2h-3v-1h3z"/>
+  <path fill="#267bc4" d="M41 26h3v-1h3v9h-3v2h-3z"/>
+  <path fill="#372742" d="M13 29h3v2h2v2h2v2h2v3h-2v2h-4v1h-3v-3h3v-2h2v-1h-2v-2h-3zm8 12h5v3h-5z"/>
+  <path fill="#ffdf91" d="M49 38h3v4h-3zm-5 2h3v4h-3z"/>
+</svg>
